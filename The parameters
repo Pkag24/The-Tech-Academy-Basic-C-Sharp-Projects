@@ -1,1 +1,41 @@
+csharpusing System;
 
+namespace MethodAssignment
+{
+    // The main program class where execution begins
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // Instantiate the MathOperations class to access its methods
+            MathOperations mathOps = new MathOperations();
+
+            // Call the void method, passing in two numbers (e.g., 20 and 5)
+            // This does a math operation on the first number and displays the second
+            mathOps.PerformMathAndDisplay(20, 5);
+
+            // Call the method again, this time specifying the parameters by name
+            mathOps.PerformMathAndDisplay(num1: 50, num2: 10);
+
+            // Keep the console window open so the user can see the output
+            Console.ReadLine();
+        }
+    }
+
+    // A separate class to hold the mathematical operation method
+    public class MathOperations
+    {
+        // Void method that takes two integers as parameters
+        public void PerformMathAndDisplay(int num1, int num2)
+        {
+            // Perform a math operation on the first integer (e.g., divide by 2)
+            int result = num1 / 2;
+
+            // Display the result of the math operation to the console
+            Console.WriteLine($"Result of math operation on first number: {result}");
+
+            // Display the second integer to the screen
+            Console.WriteLine($"Value of the second number passed in: {num2}");
+        }
+    }
+}
